@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URL Shortener</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>URL Shortener</h1>
+        <div class="form-container">
+            <input type="url" id="longUrl" placeholder="Enter your long URL here..." required>
+            <button onclick="shortenUrl()">Shorten URL</button>
+        </div>
+        
+        <div id="result" class="result hidden">
+            <h3>Your shortened URL:</h3>
+            <div class="url-container">
+                <input type="text" id="shortUrl" readonly>
+                <button onclick="copyUrl()">Copy</button>
+            </div>
+            <p class="original-url">Original: <span id="originalUrl"></span></p>
+        </div>
+        
+        <div id="error" class="error hidden"></div>
+        <div id="loading" class="loading hidden">Shortening URL...</div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
